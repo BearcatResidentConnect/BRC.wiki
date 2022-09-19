@@ -6,3 +6,9 @@
 
 ### Narendar Reddy Katta [![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/narendar-reddy-44418024)
 
+### Shashank Pasumarthi
+
+### Nikhil Bonthu
+
+### Manikanta Gaddameda
+
