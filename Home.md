@@ -1,6 +1,16 @@
+# 10/10/22 - Team Meeting 9:00 AM
+
+In the last meeting with the client, we discussed and showed fixing the Database Issue with the Postings API and the layout design and solving issues in the database.
+Our client has given some action items that to be completed by the next sprint meeting 
+1) Table of contents
+2) Wikipedia
+3) Deploying DB Heroku
+4) Custom Filters like user requirements for rental properties 
+We have completed it according to the client's advise.
+
 # 08/22/22 - Team Meeting 9:00 AM
 
-Had a Stand up meeting with the client and discussed about the project and finalized the project. Also finalized the functionalities of the project and also the technical requirements for the project.
+Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
 
 # 08/29/22 -  Team Meeting 9:00 AM
 
@@ -31,15 +41,7 @@ Shashank has discussed about the SQL Alchemy and also the python code for the da
 Ramu has shown the code for the login and registration page. has 
 Manikanta has done the unit testing and code for test login.
 
-# 10/10/22 - Team Meeting 9:00 AM
 
-In the last meeting with the client we have discussed and shown fix the Database Issue with the Postings API and the layout design and solving issues in database.
-Our client has given some action items that to be completed by next sprint meeting 
-1) Table of contents
-2) Wikipedia
-3) Deploying DB Heroku
-4) Custom Filter like user requirements for rental properties 
-We have completed according to the clients advise.
 
 
 
