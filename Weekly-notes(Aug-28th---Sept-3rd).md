@@ -1,1 +1,0 @@
-Finalized project idea the project is Bearcat resident connect its all about providing temporary and permanent accommodation for newly coming graduates to the university. Exploring more features to add to the project.
