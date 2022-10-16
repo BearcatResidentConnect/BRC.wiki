@@ -1,3 +1,36 @@
+# 08/22/22 - Team Meeting 9:00 AM
+
+Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
+
+# 08/29/22 -  Team Meeting 9:00 AM
+
+Finalized the project and the basic prototypes required for frontend and backend and also started to work on the database. Also confirmed the technical requirements for the project. First, we thought of using react for the frontend but as it is a time taking process we thought of using angular. And also decided to use Python for the Backend code and for the database we are using SQL Alchemy ORM.
+
+# 09/05/22 -  Team Meeting 9:00 AM
+
+We started working on the login registration page and the font color for the login and registration page. We have finalized the entities for the database and created a sketch for the database.
+
+# 09/12/22 - Team Meeting 9:00 AM
+
+We started implementing User model mapping in Python. And integrated both backend and frontend. Started writing python code for the database entities. Implementing test cases for our application. 
+
+# 09/19/22 - Team Meeting 9:00 AM
+
+we started Working on Unit Testing and React Hello world App and some React Tutorials also improved test coverage and also worked on the Integration of UI with the Backend Integrating registration API in angular Input and Output schemas. Writing validations for login signup page
+
+# 09/26/22 - Team Meeting 9:00 AM (Workshop)
+
+In the workshop, we discussed the technical stuff of our project. We discussed angular, Fast API, and python for SQL Alchemy ORM. About angular Narendra and Nikhil have discussed the key components of angular routing and why we are using angular.
+In Fast API Shashank and Manikanta have discussed the key components of Fast API an example with code written in it and also unit testing.
+In SQL Alchemy ORM Ramu has discussed why we are using ORM for our project and also the python code for the database entities.
+
+# 10/03/22 - Team Meeting 9:00 AM (MID-1)
+
+In the 1st mid-term we have shown the functionalities of our project. Narendra and Nikhil have shown the Registration form and form validations Routing. And also designed 
+Shashank has discussed SQL Alchemy and also the python code for the database entities.
+Ramu has shown the code for the login and registration page. has 
+Manikanta has done the unit testing and code for the test login.
+
 # 10/10/22 - Team Meeting 9:00 AM
 
 In the last meeting with the client, we discussed and showed fixing the Database Issue with the Postings API and the layout design and solving issues in the database.
@@ -7,40 +40,6 @@ Our client has given some action items that to be completed by the next sprint m
 3) Deploying DB Heroku
 4) Custom Filters like user requirements for rental properties 
 We have completed it according to the client's advise.
-
-# 08/22/22 - Team Meeting 9:00 AM
-
-Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
-
-# 08/29/22 -  Team Meeting 9:00 AM
-
-Finalized the project and the basic  prototypes required  for frontend and backend and also started to work on the database. Also confirmed the technical requirements for the project. First we thought of using react for the frontend but as it is a time taking process we thought of using angular. And also decided to use Python for the Backend code and for database we are using SQL Alchemy ORM.
-
-# 09/05/22 -  Team Meeting 9:00 AM
-
-We started working on the login and registration page and the font color for the login and registration page. We have finalized the entities for the database and created a sketch for database.
-
-# 09/12/22 - Team Meeting 9:00 AM
-
-We started implementing User model mapping in Python. And integrated both backend and frontend. Started writing python code for the database entities. Implementing test cases for our application. 
-
-# 09/19/22 - Team Meeting 9:00 AM
-
-we started Working on Unit Testing and React Hello world App and some React Tutorials and also improved test coverage and also worked  on Integration of UI with Backend Integrating registration API in angular Input and Output schemas. Writing validations for login signup page
-
-# 09/26/22 - Team Meeting 9:00 AM (Workshop)
-
-In workshop we discussed  about the technical stuff of our project. We discussed about angular, Fast API and python for SQL Alchemy ORM. About angular Narendra and Nikhil has discussed about the key components angular routing and why we are using angular.
-In Fast API Shashank and Manikanta has discussed about the key components of Fast API an example with code written in it and also unit testing.
-In SQL Alchemy ORM Ramu has discussed why we are using ORM for our project and  also the python code for the database entities.
-
-# 10/03/22 - Team Meeting 9:00 AM (MID-1)
-
-In the 1st mid term we have shown the functionalities of our project. Narendra and Nikhil  have shown the Registration form and form validations Routing. And also designed 
-Shashank has discussed about the SQL Alchemy and also the python code for the database entities .
-Ramu has shown the code for the login and registration page. has 
-Manikanta has done the unit testing and code for test login.
-
 
 
 
