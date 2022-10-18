@@ -1,4 +1,4 @@
-# [abc](https://github.com/) - Team Meeting 9:00 AM
+# [08/22/22](https://github.com/) - Team Meeting 9:00 AM
 
 Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
 
