@@ -50,6 +50,7 @@ Client has given a task to work Amazon relational database service (1 product) 1
 
 Another action item given by the client is to update WIKI by adding hyperlinks table of contents and back to top hyperlink
 
+----------
 
 <img src="https://raw.githubusercontent.com/vfeskov/vanilla-back-to-top/fd6b302da46f551fe3d1085029fcb8ba67517388/examples/images/coral.png" width="66" /><br/>
 ```html
@@ -59,6 +60,7 @@ Another action item given by the client is to update WIKI by adding hyperlinks t
   textColor: '#fff'
 })</script>
 ```
+----------
 
 
 
