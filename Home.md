@@ -49,23 +49,16 @@ Ramu started working on the Integration issues and started working on User posti
 Client has given a task to work Amazon relational database service (1 product) 12 months (20 gigs of data storage) Amazon dynamo Database on which Ramu and Manikanta are working
 
 Another action item given by the client is to update WIKI by adding hyperlinks table of contents and back to top hyperlink
+
+
+<img src="https://raw.githubusercontent.com/vfeskov/vanilla-back-to-top/fd6b302da46f551fe3d1085029fcb8ba67517388/examples/images/coral.png" width="66" /><br/>
+```html
 <script>addBackToTop({
-  backgroundColor: '#fff',
-  innerHTML: 'Back to Top',
-  textColor: '#333'
+  diameter: 56,
+  backgroundColor: 'rgb(255, 82, 82)',
+  textColor: '#fff'
 })</script>
-<style>
-  #back-to-top {
-    border: 1px solid #ccc;
-    border-radius: 0;
-    font-family: sans-serif;
-    font-size: 14px;
-    width: 100px;
-    text-align: center;
-    line-height: 30px;
-    height: 30px;
-  }
-</style>
+```
 
 
 
