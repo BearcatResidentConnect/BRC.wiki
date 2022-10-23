@@ -2,7 +2,7 @@
 
 Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
 
-# [08/29/22] (https://github.com/BearcatResidentConnect/BRC/issues/1) -  Team Meeting 9:00 AM
+# [[08/29/22]]((https://github.com/BearcatResidentConnect/BRC/issues/1))  -  Team Meeting 9:00 AM
 
 Finalized the project and the basic prototypes required for frontend and backend and also started to work on the database. Also confirmed the technical requirements for the project. First, we thought of using react for the frontend but as it is a time taking process we thought of using angular. And also decided to use Python for the Backend code and for the database we are using SQL Alchemy ORM.
 
