@@ -14,7 +14,7 @@ We started working on the login registration page and the font color for the log
 
 We started implementing User model mapping in Python. And integrated both backend and frontend. Started writing python code for the database entities. Implementing test cases for our application. 
 
-# [09/19/22] - Team Meeting 9:00 AM
+# [09/19/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM
 
 we started Working on Unit Testing and React Hello world App and some React Tutorials also improved test coverage and also worked on the Integration of UI with the Backend Integrating registration API in angular Input and Output schemas. Writing validations for login signup page
 
