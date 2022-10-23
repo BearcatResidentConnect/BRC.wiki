@@ -51,8 +51,8 @@ Client has given a task to work Amazon relational database service (1 product) 1
 Another action item given by the client is to update WIKI by adding hyperlinks table of contents and back to top hyperlink
 
 [Back to top](#) // any text here would work unless you want to point to a particular id in the html
+ <a href="#top" style="color:steelblue;" >Back to top</a> [`r fa("arrow-up", height = "2em", width = "1em", fill = "steelblue")`](#) 
 
-[Back to top]<img src="https://raw.githubusercontent.com/vfeskov/vanilla-back-to-top/fd6b302da46f551fe3d1085029fcb8ba67517388/examples/images/different-arrow.png" width="72" /><br/>
 
 
 
