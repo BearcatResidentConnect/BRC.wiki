@@ -18,7 +18,7 @@ We started implementing User model mapping in Python. And integrated both backen
 
 we started Working on Unit Testing and React Hello world App and some React Tutorials also improved test coverage and also worked on the Integration of UI with the Backend Integrating registration API in angular Input and Output schemas. Writing validations for login signup page
 
-# [[09/26/22](https://github.com/BearcatResidentConnect/BRC/issues/1)] - Team Meeting 9:00 AM (Workshop)
+# [09/26/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM (Workshop)
 
 In the workshop, we discussed the technical stuff of our project. We discussed angular, Fast API, and python for SQL Alchemy ORM. About angular Narendra and Nikhil have discussed the key components of angular routing and why we are using angular.
 In Fast API Shashank and Manikanta have discussed the key components of Fast API an example with code written in it and also unit testing.
