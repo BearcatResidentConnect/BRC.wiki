@@ -10,7 +10,7 @@ Finalized the project and the basic prototypes required for frontend and backend
 
 We started working on the login registration page and the font color for the login and registration page. We have finalized the entities for the database and created a sketch for the database.
 
-# [09/12/22] - Team Meeting 9:00 AM
+# [09/12/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM
 
 We started implementing User model mapping in Python. And integrated both backend and frontend. Started writing python code for the database entities. Implementing test cases for our application. 
 
