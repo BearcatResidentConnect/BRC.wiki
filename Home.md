@@ -24,14 +24,14 @@ In the workshop, we discussed the technical stuff of our project. We discussed a
 In Fast API Shashank and Manikanta have discussed the key components of Fast API an example with code written in it and also unit testing.
 In SQL Alchemy ORM Ramu has discussed why we are using ORM for our project and also the python code for the database entities.
 
-# [10/03/22] - Team Meeting 9:00 AM (MID-1)
+# [10/03/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM (MID-1)
 
 In the 1st mid-term we have shown the functionalities of our project. Narendra and Nikhil have shown the Registration form and form validations Routing. And also designed 
 Shashank has discussed SQL Alchemy and also the python code for the database entities.
 Ramu has shown the code for the login and registration page. has 
 Manikanta has done the unit testing and code for the test login.
 
-# [10/10/22] - Team Meeting 9:00 AM
+# [10/10/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM
 
 In the last meeting with the client, we discussed and showed fixing the Database Issue with the Postings API and the layout design and solving issues in the database.
 Our client has given some action items that to be completed by the next sprint meeting 
@@ -41,7 +41,7 @@ Our client has given some action items that to be completed by the next sprint m
 4) Custom Filters like user requirements for rental properties 
 We have completed it according to the client's advise.
 
-# [10/17/22] - Team Meeting 9:00 AM
+# [10/17/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM
 
 Ramu started working on the Integration issues and started working on User postings APIs and the remaining part of the code as the part of backend. Narendra started working on Getting token from service end for valid user login and sending tokens to the header. Shashank As a part of database working on input and output schemas for database API and updating wiki and added hyperlinks and table of contents. Manikanta started working on API health checking. Nikhil is working on solving design issues.
     
