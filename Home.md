@@ -6,7 +6,7 @@ Had a Stand up meeting with the client and discussed the project and finalized t
 
 Finalized the project and the basic prototypes required for frontend and backend and also started to work on the database. Also confirmed the technical requirements for the project. First, we thought of using react for the frontend but as it is a time taking process we thought of using angular. And also decided to use Python for the Backend code and for the database we are using SQL Alchemy ORM.
 
-# [09/05/22] -  Team Meeting 9:00 AM
+# [09/05/22](https://github.com/BearcatResidentConnect/BRC/issues/1) -  Team Meeting 9:00 AM
 
 We started working on the login registration page and the font color for the login and registration page. We have finalized the entities for the database and created a sketch for the database.
 
