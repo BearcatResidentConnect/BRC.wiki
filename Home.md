@@ -52,14 +52,8 @@ Another action item given by the client is to update WIKI by adding hyperlinks t
 
 [Back to top](#) // any text here would work unless you want to point to a particular id in the html
 
-<img src="https://raw.githubusercontent.com/vfeskov/vanilla-back-to-top/fd6b302da46f551fe3d1085029fcb8ba67517388/examples/images/different-arrow.png" width="72" /><br/>
-```html
-<script>addBackToTop({
-  backgroundColor: '#ffda0c',
-  innerHTML: '<svg viewBox="0 0 24 24"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>',
-  textColor: '#96071f'
-})</script>
-```
+[Back to top]<img src="https://raw.githubusercontent.com/vfeskov/vanilla-back-to-top/fd6b302da46f551fe3d1085029fcb8ba67517388/examples/images/different-arrow.png" width="72" /><br/>
+
 
 
 
