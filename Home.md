@@ -39,19 +39,19 @@ Our client has given some action items that to be completed by the next sprint m
 2) Wikipedia
 3) Deploying DB Heroku
 4) Custom Filters like user requirements for rental properties 
-We have completed it according to the client's advise.
+We have completed it according to the client's advice.
 
 # [10/17/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM
 
-Ramu started working on the Integration issues and started working on User postings APIs and the remaining part of the code as the part of backend. Narendra started working on Getting token from service end for valid user login and sending tokens to the header. Shashank As a part of database working on input and output schemas for database API and updating wiki and added hyperlinks and table of contents. Manikanta started working on API health checking. Nikhil is working on solving design issues.
+Ramu started working on the Integration issues and started working on User postings APIs and the remaining part of the code as part of the backend. Narendra started working on Getting token from the service end for valid user login and sending tokens to the header. Shashank As a part of the database working on input and output schemas for database API and updating wiki and added hyperlinks and table of contents. Manikanta started working on API health checking. Nikhil is working on solving design issues.
     
         Action Item by client
-Client has given a task to work Amazon relational database service (1 product) 12 months (20 gigs of data storage) Amazon dynamo Database on which Ramu and Manikanta are working
+The client has been given a task to work on Amazon relational database service (1 product) for 12 months (20 gigs of data storage) Amazon dynamo Database on which Ramu and Manikanta are working
 
-Another action item given by the client is to update WIKI by adding hyperlinks table of contents and back to top hyperlink
+Another action item given by the client is to update WIKI by adding hyperlinks table of contents and back-to-top hyperlinks
 
 
-[back-to-top](https://github.com/BearcatResidentConnect/BRC/wiki)
+[Back-to-top](https://github.com/BearcatResidentConnect/BRC/wiki)
  
 
 
