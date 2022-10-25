@@ -63,7 +63,7 @@ Wrap lines at 72 characters
 Use the body to explain what and why you have done something. In most cases, you can leave out details about how a change has been made.
 
 
-[Back-to-top](https://github.com/BearcatResidentConnect/BRC/wiki)
+[back to top](https://github.com/BearcatResidentConnect/BRC/wiki)
  
 
 
