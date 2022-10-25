@@ -81,7 +81,4 @@ In the last sprint meeting we have given some of the action items by the client 
 
 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
-.scroll-up a {
-background: black;
-color: red;
-}
+
