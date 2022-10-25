@@ -48,7 +48,19 @@ Ramu started working on the Integration issues and started working on User posti
         Action Item by client
 The client has been given a task to work on Amazon relational database service (1 product) for 12 months (20 gigs of data storage) Amazon dynamo Database on which Ramu and Manikanta are working
 
-Another action item given by the client is to update WIKI by adding hyperlinks table of contents and back-to-top hyperlinks
+Another action item given by the client is to update WIKI by adding hyperlinks table of contents and back-to-top hyperlinks.
+
+# [10/24/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting - 9:00 AM
+
+In the last sprint meeting we have given some of the action items by the client that should be completed by the next sprint meeting.
+
+# Action Items given:
+Separate subject from body with a blank line
+Do not end the subject line with a period
+Capitalize the subject line and each paragraph
+Use the imperative mood in the subject line
+Wrap lines at 72 characters
+Use the body to explain what and why you have done something. In most cases, you can leave out details about how a change has been made.
 
 
 [Back-to-top](https://github.com/BearcatResidentConnect/BRC/wiki)
