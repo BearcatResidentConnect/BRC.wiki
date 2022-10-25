@@ -1,3 +1,25 @@
+
+<!-- CONTACT INFO -->
+## Contact Info of Collaborators
+
+Collaborators:
+* [Ramu Devarashetti](https://github.com/jaichandm)
+* [Narendra Reddy Katta](https://github.com/Adithyakrishna9)
+* [Nikhil Chowdary Bonthu](https://github.com/saibabu369)
+* [Shashank Pasumarthi](https://github.com/manoj2205)
+* [Manikanta Gaddameda](https://github.com/Harish6600)
+
+Supervisor:
+* [Dr. Chandra Mouli](https://github.com/cm2kotteti)
+
+
+
+
+
+
+
+
+
 # [08/22/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM
 
 Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
