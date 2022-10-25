@@ -1,4 +1,4 @@
-
+<a name="wiki-top"></a>
 <!-- CONTACT INFO -->
 ## Information about Team Members
 
@@ -11,13 +11,6 @@ Team Members:
 
 Supervisor:
 * [Dr. Chandra Mouli](https://github.com/cm2kotteti)
-
-
-
-
-
-
-
 
 
 # [08/22/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM
@@ -86,4 +79,5 @@ In the last sprint meeting we have given some of the action items by the client 
 1. Wrap lines at 72 characters
 1. Use the body to explain what and why you have done something. In most cases, you can leave out details about how a change has been made.
 
-[go to top](https://github.com/BearcatResidentConnect/BRC/wiki)
+
+[back to top](https://github.com/BearcatResidentConnect/BRC/wiki)
