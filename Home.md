@@ -54,7 +54,7 @@ Another action item given by the client is to update WIKI by adding hyperlinks t
 
 In the last sprint meeting we have given some of the action items by the client that should be completed by the next sprint meeting.
 
-# Action Items given:
+ Action Items given:
 Separate subject from body with a blank line
 Do not end the subject line with a period
 Capitalize the subject line and each paragraph
