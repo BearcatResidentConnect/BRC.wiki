@@ -9,8 +9,8 @@ Team Members:
 * [Shashank Pasumarthi](https://github.com/shashank2514)
 * [Manikanta Gaddameda](https://github.com/manikanta-nwms)
 
-Supervisor:
-* [Dr. Chandra Mouli](https://github.com/cm2kotteti)
+Project Client:
+* [Dr. Chandra Mouli Kotteti](https://github.com/cm2kotteti)
 
 
 # [08/22/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM
