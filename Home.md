@@ -57,12 +57,12 @@ In the last sprint meeting we have given some of the action items by the client 
  Action Items given:
 
 
-Separate subject from body with a blank line
-Do not end the subject line with a period
-Capitalize the subject line and each paragraph
-Use the imperative mood in the subject line
-Wrap lines at 72 characters
-Use the body to explain what and why you have done something. In most cases, you can leave out details about how a change has been made.
+1. Separate subject from body with a blank line
+1. Do not end the subject line with a period
+1. Capitalize the subject line and each paragraph
+1. Use the imperative mood in the subject line
+1. Wrap lines at 72 characters
+1. Use the body to explain what and why you have done something. In most cases, you can leave out details about how a change has been made.
 
 [back to top](https://github.com/BearcatResidentConnect/BRC/wiki)
 
