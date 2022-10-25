@@ -64,6 +64,5 @@ In the last sprint meeting we have given some of the action items by the client 
 1. Wrap lines at 72 characters
 1. Use the body to explain what and why you have done something. In most cases, you can leave out details about how a change has been made.
 
-[back to top](https://github.com/BearcatResidentConnect/BRC/wiki)
 
 
