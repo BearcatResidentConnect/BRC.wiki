@@ -1,13 +1,13 @@
 
 <!-- CONTACT INFO -->
-## Contact Info of Collaborators
+## Information about Team Members
 
-Collaborators:
-* [Ramu Devarashetti](https://github.com/jaichandm)
-* [Narendra Reddy Katta](https://github.com/Adithyakrishna9)
-* [Nikhil Chowdary Bonthu](https://github.com/saibabu369)
-* [Shashank Pasumarthi](https://github.com/manoj2205)
-* [Manikanta Gaddameda](https://github.com/Harish6600)
+Team Members:
+* [Ramu Devarashetti](https://github.com/RamuDevarashetti1)
+* [Narendra Reddy Katta](https://github.com/Narendarkatta)
+* [Nikhil Chowdary Bonthu](https://github.com/nikchowdary)
+* [Shashank Pasumarthi](https://github.com/shashank2514)
+* [Manikanta Gaddameda](https://github.com/manikanta-nwms)
 
 Supervisor:
 * [Dr. Chandra Mouli](https://github.com/cm2kotteti)
