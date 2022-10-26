@@ -27,7 +27,7 @@ Project Client:
 | 10/17/22 |
 | 10/24/22 |
 
-# (Sprint meeting-1 - Team Meeting 9:00 AM)
+# Sprint meeting-1 - Team Meeting 9:00 AM
 
 Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
 
