@@ -12,7 +12,22 @@ Team Members:
 Project Client:
 * [Dr. Chandra Mouli Kotteti](https://github.com/cm2kotteti)
 
+
+
+Go to section
+* [Hello](#hello)  
+* [Hello World](#hello-world)
+* [Another section](#new-section) <-- it's called 'Another section' in this list but refers to 'New section'
+
+
+## Hello
+### Hello World
+## New section
+
 #  Table Of Contents 
+* [SM1](#SprintMeeting@08/22/22)
+
+
  | Date of Sprint Meeting | 
  | ----- |      
  | [Sprint meeting-1 - Team Meeting 9:00 AM (08/22/22)][] |
@@ -26,7 +41,7 @@ Project Client:
  | 10/17/22 |
  | 10/24/22 |
 
-# Sprint meeting-1 - Team Meeting 9:00 AM (08/22/22)
+# SprintMeeting@08/22/22
 
 Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
 
@@ -95,13 +110,5 @@ In the last sprint meeting we have given some of the action items by the client 
 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
-Go to section
-* [Hello](#hello)  
-* [Hello World](#hello-world)
-* [Another section](#new-section) <-- it's called 'Another section' in this list but refers to 'New section'
 
-
-## Hello
-### Hello World
-## New section
 
