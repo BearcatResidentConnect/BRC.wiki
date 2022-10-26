@@ -14,13 +14,14 @@ Project Client:
 
 
 
-| Date of the sprint meeting | 
-| ---- |
-| 08/22/22 |
-| 08/29/22 |
-| 09/05/22 |
-| 09/12/22 |
-| 09/19/22 |
+ Table Of Contents 
+| Sprint Meeting number |      |Date of Sprint Meeting|
+| --------------------- |      | --------------------- |
+|Date of the sprint meeting-1| | 08/22/22 |
+|Date of the sprint meeting-2| | 08/29/22 |
+|Date of the sprint meeting-3| | 09/05/22 |
+|Date of the sprint meeting-4| | 09/12/22 |
+|Date of the sprint meeting-5| | 09/19/22 |
 | 09/26/22 |
 | 10/03/22 |
 | 10/10/22 |
