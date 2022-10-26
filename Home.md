@@ -25,7 +25,7 @@ Go to section
 ## New section
 
 #  Table Of Contents 
-* [SM1](#SprintMeeting@08/22/22)
+* [SM1](#SprintMeeting1)
 
 
  | Date of Sprint Meeting | 
@@ -41,7 +41,7 @@ Go to section
  | 10/17/22 |
  | 10/24/22 |
 
-# SprintMeeting@08/22/22
+# SprintMeeting1
 
 Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
 
