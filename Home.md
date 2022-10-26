@@ -12,20 +12,9 @@ Team Members:
 Project Client:
 * [Dr. Chandra Mouli Kotteti](https://github.com/cm2kotteti)
 
-
-
-Go to section
-* [Hello](#hello)  
-* [Hello World](#hello-world)
-* [Another section](#new-section) <-- it's called 'Another section' in this list but refers to 'New section'
-
-
-## Hello
-### Hello World
-## New section
-
 #  Table Of Contents 
-* [SM1](#SprintMeeting1)
+* [Sprint Meeting1 @ 08/22/22](#SprintMeeting1)
+* [Sprint Meeting2 @ 08/29/22](#SprintMeeting2)
 
 
  | Date of Sprint Meeting | 
@@ -45,7 +34,7 @@ Go to section
 
 Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
 
-# Sprint meeting-2 -  Team Meeting 9:00 AM
+# SprintMeeting2
 
 Finalized the project and the basic prototypes required for frontend and backend and also started to work on the database. Also confirmed the technical requirements for the project. First, we thought of using react for the frontend but as it is a time taking process we thought of using angular. And also decided to use Python for the Backend code and for the database we are using SQL Alchemy ORM.
 
