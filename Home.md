@@ -19,7 +19,7 @@ Project Client:
 
  | Date of Sprint Meeting | 
  | ----- |      
- | [Sprint meeting-1 - Team Meeting 9:00 AM (08/22/22)][] |
+ | * [Sprint Meeting1 @ 08/22/22](#SprintMeeting1) |
  | 08/29/22 |
  | 09/05/22 |
  | 09/12/22 |
