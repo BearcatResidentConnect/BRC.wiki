@@ -12,9 +12,7 @@ Team Members:
 Project Client:
 * [Dr. Chandra Mouli Kotteti](https://github.com/cm2kotteti)
 
-
-
- Table Of Contents 
+#  Table Of Contents 
 | Sprint Meeting number |      |Date of Sprint Meeting|
 | --------------------- |      | --------------------- |
 |Date of the sprint meeting-1| | 08/22/22 |
