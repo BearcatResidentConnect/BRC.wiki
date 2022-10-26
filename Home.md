@@ -14,7 +14,7 @@ Project Client:
 
 
 
-| Date of the sprint meeting |
+| Date of the sprint meeting | 
 | ---- |
 | 08/22/22 |
 | 08/29/22 |
@@ -27,9 +27,7 @@ Project Client:
 | 10/17/22 |
 | 10/24/22 |
 
-
-
-# [08/22/22](https://github.com/BearcatResidentConnect/BRC/issues/1) - Team Meeting 9:00 AM
+# [08/22/22](Sprint meeting-1 - Team Meeting 9:00 AM)
 
 Had a Stand up meeting with the client and discussed the project and finalized the project. Also finalized the functionalities project and also the technical requirements for the project.
 
