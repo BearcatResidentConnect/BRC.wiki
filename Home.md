@@ -13,14 +13,11 @@ Project Client:
 * [Dr. Chandra Mouli Kotteti](https://github.com/cm2kotteti)
 
 #  Table Of Contents 
-* [Sprint Meeting1 @ 08/22/22](#SprintMeeting1)
-* [Sprint Meeting2 @ 08/29/22](#SprintMeeting2)
-
 
  | Date of Sprint Meeting | 
  | ----- |      
- | * [Sprint Meeting1 @ 08/22/22](#SprintMeeting1) |
- | 08/29/22 |
+ | [Sprint Meeting1 @ 08/22/22](#SprintMeeting1) |
+ | [Sprint Meeting2 @ 08/29/22](#SprintMeeting2) |
  | 09/05/22 |
  | 09/12/22 |
  | 09/19/22 |
