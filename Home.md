@@ -93,6 +93,20 @@ In the last sprint meeting we have given some of the action items by the client 
 1. Wrap lines at 72 characters
 1. Use the body to explain what and why you have done something. In most cases, you can leave out details about how a change has been made.
 
+# SprintMeeting10
+
+In the last sprint meeting we have given some of the action items by the client that should be completed by the next sprint meeting.
+
+ Action Items given:
+
+
+1. Separate subject from body with a blank line
+1. Do not end the subject line with a period
+1. Capitalize the subject line and each paragraph
+1. Use the imperative mood in the subject line
+1. Research on Deployment.
+1. Sent grid API Debug and JWT.
+1. Making resposnsive of remaing pages
 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
