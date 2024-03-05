@@ -8,7 +8,7 @@
 
 ### Shashank Pasumarthi
 
-### Nikhil Bonthu
+### NikhilChowdary Bonthu
 
 ### Manikanta Gaddameda
 
