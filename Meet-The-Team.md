@@ -8,7 +8,7 @@
 
 ### Shashank Pasumarthi
 
-### NikhilChowdary Bonthu
+### NikhilChowdary Bonthu [![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/nikhil-chowdary-bonthu-404a871a0)
 
 ### Manikanta Gaddameda
 
